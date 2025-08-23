@@ -22,3 +22,5 @@
 2025-08-23 20:49:27.693 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms [ ]
 2025-08-23 20:49:27.744 [http-nio-8080-exec-2] INFO  com.example.demo.util.AppLogger - Fetching all PDF summaries [68aa2957cec5bda6faaccec7d26454a6 faaccec7d26454a6]
 2025-08-23 20:49:27.839 [http-nio-8080-exec-2] INFO  com.example.demo.util.AppLogger - Successfully fetched all PDF summaries [68aa2957cec5bda6faaccec7d26454a6 faaccec7d26454a6]
+2025-08-23 21:36:52.823 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete [ ]
+2025-08-23 21:36:52.828 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete [ ]
