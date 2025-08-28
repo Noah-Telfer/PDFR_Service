@@ -18,6 +18,8 @@
   <name>demo</name>
   <description>Spring Boot Demo with Zipkin Tracing</description>
 
+
+
   <properties>
     <java.version>17</java.version>
   </properties>
@@ -75,13 +77,6 @@
     </dependency>
 
 
-
-
-
-
-
-
-
     <!-- Devtools (optional for hot reload) -->
     <dependency>
       <groupId>org.springframework.boot</groupId>
@@ -107,5 +102,20 @@
       </plugin>
     </plugins>
   </build>
+  
+    <profiles>
+    <profile>
+      <id>dev</id>
+      <properties>
+        <spring.profiles.active>dev</spring.profiles.active>
+      </properties>
+    </profile>
 
+    <profile>
+      <id>prod</id>
+      <properties>
+        <spring.profiles.active>prod</spring.profiles.active>
+      </properties>
+    </profile>
+  </profiles>
 </project>
